@@ -1,0 +1,9 @@
+Enter the number of array elements: 
+Initial arrays:
+Array A: 4 3 2 1 0 
+Array B: 5.00 10.00 15.00 20.00 25.00 
+
+Results:
+Average value of array A = 2.00
+Minimum value of array A = 0
+Maximum value of array B = 25.00
